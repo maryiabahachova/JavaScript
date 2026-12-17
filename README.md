@@ -25,13 +25,15 @@ This project was created as my **final project for a JavaScript course at univer
 
 - JavaScript (ES6+)
 - Browser console for interaction
-- Object-oriented programming concepts
+- Basic methods and structures in JavaScript
 
 ## Future Improvements
 
 - Add a web-based UI for a more interactive experience
 - Implement a scoring system and leaderboard
 - Expand the dataset with more countries and richer hints
+- Object-oriented programming concepts
+- Optimisation of the solution
 
 ## License
 
